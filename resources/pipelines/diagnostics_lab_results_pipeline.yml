@@ -1,0 +1,11 @@
+resources:
+  pipelines:
+    diagnostics_lab_results_pipeline:
+      name: diagnostics_lab_results_pipeline
+      catalog: cicd_with_vibe
+      target: diagnostics
+      serverless: true
+      edition: ADVANCED
+      libraries:
+        - file:
+            path: ../../src/pipelines/diagnostics_lab_results/lab_results.py
